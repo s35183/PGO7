@@ -41,7 +41,8 @@ public abstract class MembershipPlan implements Billable {
     public String getPlanCode() { return planCode; }
     public String getClientName() { return clientName; }
     public int getMonths() { return months; }
-
+    public double getBaseMonthlyFee() { return baseMonthlyFee; }
+    public boolean isAutoRenew() { return autoRenew; }
     @Override
     public String toString() {
         return String.format("Тип: %s, Code: %s, Client: %s, Time: %d мес., Auto renew: %b",
